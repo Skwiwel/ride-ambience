@@ -1,6 +1,6 @@
 # Ride Ambience
 
-> Kind of broke with time
+> Kind of broke with time, don't use
 
 A static web app combining YouTube video with radio. It includes a preset playlist and radio list. The playlists can include any kind of videos, but the app was originally intended to include a playlist of a calm ride through some area. The app is designed to provide some background noise while the user is doing some other stuff (kind of like a TV).
 
@@ -15,7 +15,7 @@ It was developed for my own personal use and to refresh my JS and CSS knowledge.
 
 Since the app is designed to work as a static web page I put it on GitHub Pages. It's fully functional from there.
 
-**[GitHub Pages link](https://skwiwel.github.io/ride-ambience/dist/index.html)**
+~~**GitHub Pages link**~~
 
 
 ## Inner workings
